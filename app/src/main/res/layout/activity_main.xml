@@ -207,7 +207,8 @@
                             android:layout_height="56dp"
                             android:layout_marginEnd="8dp"
                             android:layout_weight="1"
-                            android:text="@string/btn_clear" />
+                            android:text="@string/btn_clear"
+                            android:textColor="@color/black" />
 
                         <com.google.android.material.button.MaterialButton
                             android:id="@+id/buttonCalculate"
@@ -216,7 +217,7 @@
                             android:layout_weight="2"
                             android:text="@string/btn_calculate"
                             app:icon="@drawable/ic_bolt"
-                            app:iconTint="@color/accent" />
+                            app:iconTint="@color/black" />
                     </LinearLayout>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
@@ -337,8 +338,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
                 android:text="@string/btn_history"
+                android:textColor="@color/black"
                 app:icon="@drawable/ic_history"
-                app:iconTint="@color/primary" />
+                app:iconTint="@color/black" />
 
             <TextView
                 style="@style/HelperText"

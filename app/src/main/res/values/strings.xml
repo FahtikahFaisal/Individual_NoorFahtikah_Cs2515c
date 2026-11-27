@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">PowerBill Tikah</string>
+    <string name="app_name">ElectriSpark</string>
 
     <!-- Activity titles (title bar) -->
     <string name="title_history">Bill History</string>
@@ -85,7 +85,7 @@
     <string name="github_url">https://github.com/FahtikahFaisal/Individual_NoorFahtikah_Cs2515c</string>
     <string name="copyright">© 2026 Noor Fahtikah binti Mohammed Faisal. All rights reserved.\nThis app was developed for ICT602 individual assignment purposes only.</string>
     <string name="about_app_title">About this app</string>
-    <string name="about_app_desc">PowerBill Tikah estimates your monthly electricity bill using block tariff rates. It calculates the total charges, applies your rebate, and saves every estimate in a local database so you can view, edit or delete it later.</string>
+    <string name="about_app_desc">ElectriSpark estimates your monthly electricity bill using block tariff rates. It calculates the total charges, applies your rebate, and saves every estimate in a local database so you can view, edit or delete it later.</string>
     <string name="about_student_title">Developer</string>
     <string name="about_howto_title">How to use the app</string>
     <string name="about_howto" formatted="false">1. On the main page, select the month from the drop-down list.\n\n2. Type the number of electricity units used in kWh. Only whole numbers from 1 to 1000 are accepted; an error message is shown if the value is empty or out of range.\n\n3. Drag the slider to set the rebate percentage (0% to 5%).\n\n4. Tap CALCULATE. The total charges, rebate amount, final cost and a block-by-block breakdown are shown on the same page.\n\n5. Tap SAVE TO HISTORY to store the result in the local database. If you change any input, tap CALCULATE again before saving.\n\n6. Tap VIEW HISTORY (or the list icon in the title bar) to see all saved bills, sorted by month. The list shows the month and final cost.\n\n7. Tap any record to open its details. There you can edit the month, units or rebate and tap UPDATE, or tap DELETE to remove it.\n\n8. Tap CLEAR on the main page to reset the form.</string>

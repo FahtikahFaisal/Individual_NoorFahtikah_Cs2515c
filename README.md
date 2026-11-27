@@ -1,4 +1,4 @@
-# ⚡ PowerBill Tikah – Monthly Electricity Bill Estimator
+# ⚡ ElectriSpark – Monthly Electricity Bill Estimator
 
 An Android app (Java) that estimates a monthly electricity bill using block tariff rates, applies a rebate, and stores every estimate in a local SQLite database.
 
