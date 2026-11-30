@@ -152,7 +152,7 @@ public class MainActivity extends AppCompatActivity {
         if (error != null) valid = false;
 
         if (!valid) {
-            Toast.makeText(this, R.string.msg_fix_errors, Toast.LENGTH_SHORT).show();
+            Snackbar.make(findViewById(R.id.rootMain), R.string.msg_fix_errors, Snackbar.LENGTH_SHORT).show();
             return;
         }
 

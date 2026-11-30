@@ -40,7 +40,7 @@ Example: 467 kWh → 200 × 0.218 + 100 × 0.334 + 167 × 0.516 = **RM 163.17**;
 The signed APK is available under **Releases** on this page.
 
 ## Demo video
-YouTube: _link will be added here_
+YouTube: https://youtu.be/-Sy6Qb965LY?si=-9yl7NosAO1kDFpv
 
 ## Tech
 - Android Studio, Java, min SDK 24
